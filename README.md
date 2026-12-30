@@ -52,7 +52,7 @@ This capstone project analyzes 2024 flight data from a major Dubai hub carrier t
 
 - **Best Overall**: Airbus A380 (23.18%)
 - **Best on Long-Haul**: Boeing 787-9 (24.33%)
-- **Best on Medium-Haul**: Airbus A380 (26.91%)
+- **Best on Medium-Haul**: Boeing 777-300ER (27.73%)
 - Wide-body aircraft clearly dominate in profitability
 - Narrow-body aircraft show losses on short-haul routes
 

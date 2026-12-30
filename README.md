@@ -11,7 +11,7 @@ This capstone project analyzes 2024 flight data from a major Dubai hub carrier t
 **Key Findings:**
 - The **Airbus A380** is the strongest overall performer with **23.18%** average profit margin.
 - The **Boeing 787-9** excels on long-haul routes (**24.33%** margin).
-- Wide-body aircraft significantly outperform narrow-body aircraft in this network.
+- **Route length matters more than aircraft size.** On short-haul, narrow-bodies and wide-bodies lose about the same on average, and only the Boeing 777-300ER makes money.
 - Narrow-bodies (A320 & 737-800) are currently unprofitable on short-haul routes.
 
 **Strategic Recommendations**
@@ -53,7 +53,7 @@ This capstone project analyzes 2024 flight data from a major Dubai hub carrier t
 - **Best Overall**: Airbus A380 (23.18%)
 - **Best on Long-Haul**: Boeing 787-9 (24.33%)
 - **Best on Medium-Haul**: Boeing 777-300ER (27.73%)
-- Wide-body aircraft clearly dominate in profitability
+- Route length matters more than aircraft size
 - Narrow-body aircraft show losses on short-haul routes
 
 ---
@@ -70,7 +70,7 @@ This capstone project analyzes 2024 flight data from a major Dubai hub carrier t
 
 ## 6. Conclusion & Business Recommendations
 
-The analysis clearly demonstrates that **wide-body aircraft** significantly outperform narrow-bodies in Dubai-based operations. The performance gap is particularly evident on medium and long-haul routes, where the A380 and 787-9 deliver superior profitability.
+**Route length matters more than aircraft size.** On short-haul, narrow-bodies and wide-bodies lose about the same on average, and only the Boeing 777-300ER makes money.
 
 **Key Business Recommendations:**
 

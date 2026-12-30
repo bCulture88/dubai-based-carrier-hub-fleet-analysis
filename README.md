@@ -17,7 +17,7 @@ This capstone project analyzes 2024 flight data from a major Dubai hub carrier t
 **Strategic Recommendations**
 - Prioritize Boeing 787-9 for ultra long-haul routes
 - Deploy Airbus A380 on high-demand medium-haul routes
-- Re-evaluate narrow-body operations on short-haul routes
+- Re-evaluate short-haul operations for every aircraft except the Boeing 777-300ER
 - Implement data-driven aircraft assignment based on route difficulty
 
 ---
@@ -79,7 +79,7 @@ This capstone project analyzes 2024 flight data from a major Dubai hub carrier t
 - Deploy Airbus A380 on high-demand medium-haul routes
 
 **Operational Optimization**
-- Re-evaluate or restructure narrow-body operations on short-haul routes due to consistent losses
+- Re-evaluate or restructure short-haul operations for every aircraft except the Boeing 777-300ER, the only one making money there
 
 **Strategic Implementation**
 - Develop a data-driven aircraft assignment system using route difficulty metrics (altitude difference + flight duration)
